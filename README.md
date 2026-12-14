@@ -6,6 +6,8 @@ Fakultas Teknologi Informasi, Program Studi Informatika, Universitas Kristen Dut
 - **Nama:** Alphantius Vincent
 - **NIM:** 71230967
 - **Nama Basis Data:** `db_uas_71230967`
+- **Laporan Dokumentasi UAS (PDF):** [`Laporan_UAS_PWL_71230967_Alphantius_Vincent.pdf`](./Laporan_UAS_PWL_71230967_Alphantius_Vincent.pdf)
+- **Berkas Ekspor Basis Data (SQL):** [`database/db_uas_71230967.sql`](./database/db_uas_71230967.sql)
 
 ## Fitur Utama
 1. **Otentikasi (Laravel Breeze — Blade with Alpine):** Login, registrasi anggota baru, manajemen profil, logout, serta redirect otomatis berdasarkan peran (`admin` / `anggota`).
